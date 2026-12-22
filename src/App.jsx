@@ -132,14 +132,22 @@ export default function App() {
           <ul className="checks">
             <li>The app has no internet permission, so it can't send your data anywhere.</li>
             <li>No account, no sign-in, no ads and no tracking.</li>
-            <li>Backups are files you save yourself, in a place you choose.</li>
+            <li>
+              From version 1.0.1, Android's Google backup is off for Xpenflo, so your entries aren't copied to
+              your Google account.
+            </li>
+            <li>
+              Backups are files you save yourself, in a place you choose. Save one now and then: it's the only
+              way to get your entries back if you lose your phone.
+            </li>
           </ul>
           <p className="small">This website has no cookies or analytics. It gets the list of releases from GitHub.</p>
         </section>
       </main>
 
       <footer className="wrap foot">
-        <p>Xpenflo · Made with Flutter</p>
+        <p>© 2026 Xpenflo. All rights reserved.</p>
+        <p>Made with Flutter</p>
       </footer>
     </>
   );
