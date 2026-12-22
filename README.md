@@ -1,15 +1,26 @@
-# TrackFlow website
+# Xpenflo website
 
-The website for TrackFlow, a simple expense tracker for Android: https://sonal-aot.github.io/trackflow-site/
+The website for Xpenflo, a simple expense tracker for Android. React + Vite; the build is plain static files.
 
-Plain HTML, CSS and JavaScript, served by GitHub Pages from `main`. No build step.
+## Run and build
+
+```sh
+npm ci            # install the exact versions in package-lock.json
+npm run dev       # local preview while editing
+npm test          # checks how GitHub releases are read
+npm run build     # writes the site to dist/
+```
+
+Deploy the `dist/` folder to any static host (Netlify, Vercel, Cloudflare Pages, GitHub Pages…).
+Links inside it are relative, so it works at a domain root or in a subfolder.
 
 ## Publishing a new version of the app
 
-1. Build the release APK and name it `TrackFlow-<version>.apk`.
-2. Create a GitHub release tagged `v<version>` with that APK attached. Write the notes as plain lines.
-   Add a last line `SHA-256: <checksum>` (from `shasum -a 256 TrackFlow-<version>.apk`).
-3. The page lists the release and points its Download button at the newest APK. The 1.0.0 entry in
-   `index.html` is only shown when GitHub can't be reached; update it now and then.
+1. Build the release APK and name it `Xpenflo-<version>.apk`.
+2. Create a release in the GitHub repo named in `src/releases.js` (`REPO`), tagged `v<version>`, with
+   that APK attached. Write the notes as plain lines and end them with `SHA-256: <checksum>`
+   (from `shasum -a 256 Xpenflo-<version>.apk`).
+3. The site lists it and points its Download buttons at the newest APK. No rebuild needed.
+   The 1.0.0 entry in `src/releases.js` only shows when GitHub can't be reached; update it now and then.
 
-Screenshots in `img/` use made-up demo data.
+Screenshots in `src/screens/` use made-up demo data.
