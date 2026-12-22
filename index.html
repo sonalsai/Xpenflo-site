@@ -1,167 +1,21 @@
 <!DOCTYPE html>
-<html lang="en" data-repo="sonal-aot/trackflow-site">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>TrackFlow: a simple expense tracker for Android</title>
+  <title>Xpenflo: a simple expense tracker for Android</title>
   <meta name="description" content="Track what you spend and earn every day, across bank accounts, credit cards and cash. Free, no ads, and your data stays on your phone.">
-  <meta property="og:title" content="TrackFlow: know where your money goes">
+  <meta property="og:title" content="Xpenflo: know where your money goes">
   <meta property="og:description" content="A simple expense tracker for Android. Free, no ads, and your data stays on your phone.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://sonal-aot.github.io/trackflow-site/">
-  <meta property="og:image" content="https://sonal-aot.github.io/trackflow-site/img/icon-512.png">
-  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-  <link rel="stylesheet" href="styles.css">
-  <script type="module" src="app.js"></script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-
-  <header class="top">
-    <div class="wrap top-row">
-      <a class="brand" href="#main"><img src="img/icon.svg" alt="" width="32" height="32"> TrackFlow</a>
-      <nav aria-label="Sections">
-        <a href="#features">Features</a>
-        <a href="#screens">Screens</a>
-        <a href="#download">Download</a>
-        <a href="#privacy">Privacy</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="wrap hero">
-      <div>
-        <h1>Know where your money goes</h1>
-        <p class="lede">TrackFlow is a simple expense tracker for Android. Add what you spend and earn in a few taps, see your balance every day, and keep your bank accounts, cards and cash in one place. Everything stays on your phone.</p>
-        <p class="cta">
-          <a class="button" data-latest href="https://github.com/sonal-aot/trackflow-site/releases/download/v1.0.0/TrackFlow-1.0.0.apk">Download for Android</a>
-          <a class="link" href="#install">How to install</a>
-        </p>
-        <p class="small" data-latest-info>Version 1.0.0 · 58 MB · Android 7.0 or newer · Free, no ads</p>
-      </div>
-      <img class="phone" src="img/daily.jpg" alt="TrackFlow's daily view: today's expenses with categories and accounts, and the balance at the top" width="560" height="1164" fetchpriority="high">
-    </section>
-
-    <section id="features" class="wrap">
-      <h2>What it does</h2>
-      <div class="cards">
-        <article class="card">
-          <h3>Every day at a glance</h3>
-          <p>Today's income, expenses and transfers with your running balance. Switch to weekly, monthly or yearly views.</p>
-        </article>
-        <article class="card">
-          <h3>Bank, card and cash</h3>
-          <p>Keep each account separate and move money between them. Your total balance takes off what you owe on cards.</p>
-        </article>
-        <article class="card">
-          <h3>Credit card limits</h3>
-          <p>See how much of each card's limit is left, even when two cards share one limit.</p>
-        </article>
-        <article class="card">
-          <h3>Insights and PDF reports</h3>
-          <p>Spending by day and by category, compared with the period before. Export a PDF to save or share.</p>
-        </article>
-        <article class="card">
-          <h3>Backup and restore</h3>
-          <p>Save a backup file wherever you like, such as Google Drive, and restore it on a new phone.</p>
-        </article>
-        <article class="card">
-          <h3>Quick, and easy to fix</h3>
-          <p>Searchable categories, one-tap dates, and Undo when you delete something by mistake. Light and dark themes.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="screens" class="wrap gallery" aria-roledescription="carousel" aria-label="Screenshots">
-      <div class="gallery-head">
-        <h2>Screens</h2>
-        <div class="gallery-buttons">
-          <button type="button" data-direction="-1" aria-label="Previous screenshot">‹</button>
-          <button type="button" data-direction="1" aria-label="Next screenshot">›</button>
-        </div>
-      </div>
-      <div class="track" tabindex="0" role="group" aria-label="Screenshots, scroll sideways">
-        <figure role="group" aria-roledescription="slide" aria-label="1 of 6">
-          <img src="img/daily.jpg" alt="Daily view with today's expenses and transfers" width="560" height="1164" loading="lazy">
-          <figcaption>Your day</figcaption>
-        </figure>
-        <figure role="group" aria-roledescription="slide" aria-label="2 of 6">
-          <img src="img/monthly.jpg" alt="Monthly view listing each day's entries with day totals and balance" width="560" height="1164" loading="lazy">
-          <figcaption>Your month, day by day</figcaption>
-        </figure>
-        <figure role="group" aria-roledescription="slide" aria-label="3 of 6">
-          <img src="img/accounts.jpg" alt="Accounts: cash and bank balances, and two credit cards sharing one limit" width="560" height="1164" loading="lazy">
-          <figcaption>Accounts and card limits</figcaption>
-        </figure>
-        <figure role="group" aria-roledescription="slide" aria-label="4 of 6">
-          <img src="img/insights.jpg" alt="Insights: total spent this month, a bar chart by day, and spending by category" width="560" height="1164" loading="lazy">
-          <figcaption>Insights</figcaption>
-        </figure>
-        <figure role="group" aria-roledescription="slide" aria-label="5 of 6">
-          <img src="img/add.jpg" alt="Add entry: expense, income or transfer, with amount, title, category, date and account" width="560" height="1164" loading="lazy">
-          <figcaption>Add an entry</figcaption>
-        </figure>
-        <figure role="group" aria-roledescription="slide" aria-label="6 of 6">
-          <img src="img/settings.jpg" alt="Settings: theme choice, back up now, and restore from file" width="560" height="1164" loading="lazy">
-          <figcaption>Theme and backup</figcaption>
-        </figure>
-      </div>
-      <p class="visually-hidden" role="status" aria-live="polite"></p>
-    </section>
-
-    <section id="download" class="wrap">
-      <h2>Download</h2>
-      <p>Each release is an APK file you install yourself. The SHA-256 lets you check that the file you downloaded is the one published here.</p>
-      <div id="releases" class="releases">
-        <article class="release">
-          <h3>TrackFlow 1.0.0 <span class="tag">Latest</span></h3>
-          <p class="small">21 Dec 2026 · 58 MB</p>
-          <p class="notes">First public release.</p>
-          <p><a class="button" href="https://github.com/sonal-aot/trackflow-site/releases/download/v1.0.0/TrackFlow-1.0.0.apk">Download APK</a></p>
-          <p class="small">SHA-256 <code>6099a0d302164bec7ccbfe6d29b8c2c1710e7b78c4cda9f95ea41b1c6b3831fe</code></p>
-        </article>
-      </div>
-      <p class="small"><a href="https://github.com/sonal-aot/trackflow-site/releases">All releases on GitHub</a></p>
-      <template id="release-template">
-        <article class="release">
-          <h3><span data-name></span> <span class="tag" data-latest-tag>Latest</span></h3>
-          <p class="small" data-meta></p>
-          <p class="notes" data-notes></p>
-          <p><a class="button" data-apk></a></p>
-          <p class="small" data-sha-line>SHA-256 <code data-sha></code></p>
-        </article>
-      </template>
-    </section>
-
-    <section id="install" class="wrap">
-      <h2>How to install</h2>
-      <ol class="steps">
-        <li><strong>Download the APK</strong> on your Android phone.</li>
-        <li><strong>Open the file</strong> from your notifications or the Files app. If Android asks, allow your browser or Files app to install unknown apps.</li>
-        <li><strong>Tap Install.</strong> Google Play Protect may warn you because the app doesn't come from the Play Store. Tap <em>More details</em>, then <em>Install anyway</em>. The exact words differ between phones.</li>
-        <li><strong>Updating later?</strong> Install the new APK over the old one. Your entries stay.</li>
-      </ol>
-      <p class="small">There's no iPhone version yet.</p>
-    </section>
-
-    <section id="privacy" class="wrap">
-      <h2>Your data stays on your phone</h2>
-      <ul class="checks">
-        <li>The app has no internet permission, so it can't send your data anywhere.</li>
-        <li>No account, no sign-in, no ads and no tracking.</li>
-        <li>Backups are files you save yourself, in a place you choose.</li>
-      </ul>
-      <p class="small">This website has no cookies or analytics. It's hosted on GitHub Pages and gets the list of releases from GitHub.</p>
-    </section>
-  </main>
-
-  <footer class="wrap foot">
-    <p>TrackFlow · Made with Flutter · <a href="https://github.com/sonal-aot/trackflow-site">This site on GitHub</a></p>
-  </footer>
+  <div id="root"></div>
+  <noscript>Xpenflo's website needs JavaScript turned on.</noscript>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
