@@ -1,14 +1,14 @@
 // The GitHub repo whose Releases hold the APKs. Change this line if the repo moves.
-export const REPO = 'sonalsai/trackflow-site';
+export const REPO = 'sonalsai/Xpenflo-site';
 
 // Shown until GitHub answers, or if it can't be reached.
 export const fallback = [{
-  version: '1.0.0',
-  date: '2026-12-21T12:00:00Z',
-  size: 58_438_003,
-  notes: 'First public release.',
-  url: `https://github.com/${REPO}/releases/download/v1.0.0/Xpenflo-1.0.0.apk`,
-  sha: 'ba2efcb7ee06713a681ef471a6d9ca1e940ce29314e9ce07a2d69ddb59f2ea7a',
+  version: '1.0.1',
+  date: '2026-12-22T09:21:41Z',
+  size: 58_437_193,
+  notes: 'Fixes and better privacy.',
+  url: `https://github.com/${REPO}/releases/download/v1.0.1/Xpenflo-1.0.1.apk`,
+  sha: '4ef52616a41fee04ee85bb2b5b3533a06440444d59fe4bbc0ba73f1351701f06',
 }];
 
 /** GitHub's list of releases → the APK releases the page shows, in the same order. */

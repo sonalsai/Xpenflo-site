@@ -119,7 +119,8 @@ main { overflow-x: clip; } /* the screenshot row runs to the window edges */
 .steps li, .checks li { margin-bottom: 0.75rem; }
 .checks li::marker { content: "✓  "; color: var(--brand); font-weight: 700; }
 
-.foot { border-top: 1px solid var(--line); padding-block: 2rem; color: var(--muted); font-size: 0.92rem; }
+.foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1.5rem; border-top: 1px solid var(--line); padding-block: 2rem; color: var(--muted); font-size: 0.92rem; }
+.foot p { margin: 0; }
 
 /* ---------- Motion ----------
    Colour changes run for everyone. Anything that moves only runs when the visitor
