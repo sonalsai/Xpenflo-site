@@ -4,8 +4,8 @@ import { REPO, fallback, fetchReleases, mb } from './releases.js';
 
 const features = [
   ['Every day at a glance', "Today's income, expenses and transfers with your running balance. Switch to weekly, monthly or yearly views."],
-  ['Bank, card and cash', 'Keep each account separate and move money between them. Your total balance takes off what you owe on cards.'],
-  ['Credit card limits', "See how much of each card's limit is left, even when two cards share one limit."],
+  ['Bank, card and cash', "Move money between accounts, and see how much of each card's limit is left, even when two share one. Your total takes off what you owe on cards."],
+  ['Money you lend', "Note who you lent to and what they've paid back. See what each person still owes, without it counting as spending."],
   ['Insights and PDF reports', 'Spending by day and by category, compared with the period before. Export a PDF to save or share.'],
   ['Backup and restore', 'Save a backup file wherever you like, such as Google Drive, and restore it on a new phone.'],
   ['Quick, and easy to fix', 'Searchable categories, one-tap dates, and Undo when you delete something by mistake. Light and dark themes.'],
