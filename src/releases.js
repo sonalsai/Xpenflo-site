@@ -3,12 +3,12 @@ export const REPO = 'sonalsai/Xpenflo-site';
 
 // Shown until GitHub answers, or if it can't be reached.
 export const fallback = [{
-  version: '1.1.0',
-  date: '2027-01-01T05:27:27Z',
-  size: 59_443_945,
-  notes: 'New look, groups, and splitting with friends.',
-  url: `https://github.com/${REPO}/releases/download/v1.1.0/Xpenflo-1.1.0.apk`,
-  sha: 'c19dc402012cc2a5f8e959a5ee5fdc39016dddb97c413f877d13ba39062b9523',
+  version: '1.1.1',
+  date: '2027-01-01T07:10:03Z',
+  size: 59_444_069,
+  notes: 'New "Not available" payment method.',
+  url: `https://github.com/${REPO}/releases/download/v1.1.1/Xpenflo-1.1.1.apk`,
+  sha: '4756df03f4b9b15eeb160e9df23a6b87004d1ad4f510747fbfcb6facb4635913',
 }];
 
 /** GitHub's list of releases → the APK releases the page shows, in the same order. */
