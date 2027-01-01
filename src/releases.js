@@ -3,12 +3,12 @@ export const REPO = 'sonalsai/Xpenflo-site';
 
 // Shown until GitHub answers, or if it can't be reached.
 export const fallback = [{
-  version: '1.0.2',
-  date: '2026-12-30T12:48:34Z',
-  size: 58_617_673,
-  notes: 'New: keep track of money you lend.',
-  url: `https://github.com/${REPO}/releases/download/v1.0.2/Xpenflo-1.0.2.apk`,
-  sha: 'ced6d0bfbbe998106e4d98e78b56f4c363c9535e1102994d8f25f88d34fd1a72',
+  version: '1.1.0',
+  date: '2027-01-01T05:27:27Z',
+  size: 59_443_945,
+  notes: 'New look, groups, and splitting with friends.',
+  url: `https://github.com/${REPO}/releases/download/v1.1.0/Xpenflo-1.1.0.apk`,
+  sha: 'c19dc402012cc2a5f8e959a5ee5fdc39016dddb97c413f877d13ba39062b9523',
 }];
 
 /** GitHub's list of releases → the APK releases the page shows, in the same order. */
@@ -35,5 +35,10 @@ export async function fetchReleases(signal) {
   });
   return res.ok ? parseReleases(await res.json()) : [];
 }
+
+/** Release notes as lines; the ones that start with "- " are list items. */
+export const noteLines = (notes) =>
+  notes.split('\n').map((l) => l.trim()).filter(Boolean)
+    .map((l) => ({ item: l.startsWith('- '), text: l.replace(/^- /, '') }));
 
 export const mb = (bytes) => `${Math.round(bytes / 1e6)} MB`;

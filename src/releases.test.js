@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseReleases } from './releases.js';
+import { noteLines, parseReleases } from './releases.js';
 
 const sha = 'ab'.repeat(32);
 const release = (over = {}) => ({
@@ -42,4 +42,13 @@ test('reads the SHA-256 from the notes when GitHub has none, and hides that line
   })]);
   assert.equal(r.sha, sha);
   assert.equal(r.notes, 'Fixes.');
+});
+
+test('splits notes into list items and sentences', () => {
+  assert.deepEqual(noteLines('New look.\r\n- Groups\n\n- Split-it - shared\nAndroid 7.0'), [
+    { item: false, text: 'New look.' },
+    { item: true, text: 'Groups' },
+    { item: true, text: 'Split-it - shared' },
+    { item: false, text: 'Android 7.0' },
+  ]);
 });

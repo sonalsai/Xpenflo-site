@@ -23,7 +23,11 @@ Links inside it are relative, so it works at a domain root or in a subfolder.
 3. The site lists it and points its Download buttons at the newest APK. No rebuild needed.
    The built-in entry in `src/releases.js` only shows when GitHub can't be reached; update it with each release.
 
-Screenshots in `src/screens/` use made-up demo data.
+Screenshots in `src/screens/` use made-up demo data. The amounts on the coloured notes in `src/App.jsx` come from
+them, so change both together. The look (colours, type, corners) is the app's own.
+
+The font in `src/fonts/` is a smaller cut of Anek Latin with only the letters the site uses. Its licence (SIL Open Font
+License 1.1) is beside it.
 
 ## Copyright
 
